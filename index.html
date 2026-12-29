@@ -85,7 +85,13 @@ footer .heart{display:inline-block;animation:beat 1.5s ease-in-out infinite}
 .credit{font-size:.82rem;color:#7d8aa9}
 .back{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--txt);text-decoration:none;font-weight:750;transition:.25s;backdrop-filter:blur(10px)}
 .back:hover{transform:translateY(-3px);border-color:var(--a);color:var(--a)}
-@media(max-width:640px){nav{margin:10px 12px 0;padding:11px 16px}nav .links{gap:12px;font-size:.88rem}.hero{min-height:auto;padding:52px 0 36px}.stat{min-width:128px;flex:1}.grid{grid-template-columns:1fr}.dishes{grid-template-columns:repeat(auto-fill,minmax(155px,1fr))}}
+.portrait{position:relative;margin:34px auto 4px;width:min(320px,78vw);perspective:1100px;animation:pop .9s cubic-bezier(.2,1.6,.4,1) .25s both}
+.portrait::before{content:'';position:absolute;inset:-14px;border-radius:38px;background:conic-gradient(from 0deg,var(--a),var(--b),var(--d),var(--c),var(--a));filter:blur(22px);opacity:.75;z-index:-1;animation:spinGlow 7s linear infinite}
+@keyframes spinGlow{to{transform:rotate(360deg)}}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;display:block;border-radius:30px;border:3px solid rgba(255,255,255,.35);box-shadow:0 38px 80px rgba(0,0,0,.6);transform-style:preserve-3d;transition:transform .18s ease-out;animation:floaty 5s ease-in-out infinite}
+@keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -12px}}
+.portrait figcaption{margin-top:16px;font-weight:850;color:#ffd9a0}
+@media(max-width:640px){nav{margin:10px 12px 0;padding:11px 16px}nav .links{gap:12px;font-size:.88rem}.hero{min-height:auto;padding:52px 0 36px}.stat{min-width:128px;flex:1}.grid{grid-template-columns:1fr}.dishes{grid-template-columns:repeat(auto-fill,minmax(155px,1fr))}.portrait{width:min(260px,72vw)}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
 </style></head>
 <body><div id="bg"></div><div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div><canvas id="stars"></canvas><div id="progress"></div>
@@ -94,10 +100,11 @@ footer .heart{display:inline-block;animation:beat 1.5s ease-in-out infinite}
 <main>
 <header class="hero">
  <span class="badge">👋 Namaste, main hoon Akash</span>
+ <figure class="portrait"><img data-tilt src="akash.jpg" alt="Akash Painuly — Commi 2 Chef, kaale chef coat aur safed topi mein"><figcaption>👨‍🍳 Akash Painuly — Commi 2 Chef</figcaption></figure>
  <h1><span class="w" style="animation-delay:.05s">Akash</span> <span class="w grad" style="animation-delay:.2s">Painuly</span></h1>
  <p class="role"><span id="typed"></span><span class="cursor"></span></p>
  <p class="lead">Main ek <b>Commi 2 Chef</b> hoon Perfectstayz Sukoon By The Ganges, Haridwar mein — Indian cuisine meri speciality hai. Saath mein main students ke liye free web tools bhi banata hoon aur khane par blog likhta hoon.</p>
- <div class="btns"><a class="btn" href="blog/index.html">🍽️ Food Blog Padho</a><a class="btn ghost" href="https://akashashupainuly.github.io/ubter-paper-bank/">📚 UBTER Paper Bank</a><a class="btn ghost" href="#hire">✉️ Hire Me</a></div>
+ <div class="btns"><a class="btn" href="Akash_Painuly_Resume.pdf" download>📄 Resume Download Karo</a><a class="btn" href="blog/index.html">🍽️ Food Blog Padho</a><a class="btn ghost" href="https://akashashupainuly.github.io/ubter-paper-bank/">📚 UBTER Paper Bank</a><a class="btn ghost" href="#hire">✉️ Hire Me</a></div>
  <div class="stats">
   <div class="stat reveal" data-tilt><b><span data-count="288">0</span>+</b><span>Question Papers</span></div>
   <div class="stat reveal" data-tilt><b><span data-count="11">0</span></b><span>Food Blogs</span></div>
@@ -153,7 +160,7 @@ footer .heart{display:inline-block;animation:beat 1.5s ease-in-out infinite}
 <div class="card hire reveal" data-tilt><span class="icon">📩</span><h3>Email karo, main jawab dunga</h3>
 <p>Chef (Indian cuisine), web designing ya content/blog writing — hire karne ke liye neeche wale button par click karke email bhejo. Subject pehle se bhara milega, bas apna message likh kar bhej do.</p>
 <a class="mail" href="mailto:akashpainuly14@gmail.com?subject=Hiring%20ke%20liye%20sampark%20%E2%80%94%20Akash%20Painuly&body=Namaste%20Akash%2C%0A%0AMain%20aapko%20hire%20karne%20ke%20baare%20mein%20baat%20karna%20chahta%2Fchahti%20hoon.%0A%0AKaam%3A%20%0ACompany%2FHotel%3A%20%0ALocation%3A%20%0ASalary%2FBudget%3A%20%0A%0ADhanyavaad">akashpainuly14@gmail.com</a>
-<div class="btns"><a class="btn" href="mailto:akashpainuly14@gmail.com?subject=Hiring%20ke%20liye%20sampark%20%E2%80%94%20Akash%20Painuly&body=Namaste%20Akash%2C%0A%0AMain%20aapko%20hire%20karne%20ke%20baare%20mein%20baat%20karna%20chahta%2Fchahti%20hoon.%0A%0AKaam%3A%20%0ACompany%2FHotel%3A%20%0ALocation%3A%20%0ASalary%2FBudget%3A%20%0A%0ADhanyavaad">✉️ Gmail par Email Bhejo</a></div>
+<div class="btns"><a class="btn" href="mailto:akashpainuly14@gmail.com?subject=Hiring%20ke%20liye%20sampark%20%E2%80%94%20Akash%20Painuly&body=Namaste%20Akash%2C%0A%0AMain%20aapko%20hire%20karne%20ke%20baare%20mein%20baat%20karna%20chahta%2Fchahti%20hoon.%0A%0AKaam%3A%20%0ACompany%2FHotel%3A%20%0ALocation%3A%20%0ASalary%2FBudget%3A%20%0A%0ADhanyavaad">✉️ Gmail par Email Bhejo</a><a class="btn ghost" href="Akash_Painuly_Resume.pdf" download>📄 Resume Download Karo</a></div>
 </div></section>
 </main>
 <footer>© Akash Painuly — Commi 2 Chef, Indian Cuisine · Banaya gaya <span class="heart">❤️</span> ke saath</footer>
